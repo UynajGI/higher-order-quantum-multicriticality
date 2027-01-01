@@ -1,0 +1,11 @@
+feature,lambda2,lambda3
+tricritical,-0.5,0
+tricritical,0.5,0.5
+continuation,-1.64,-0.57
+continuation,-0.5,0
+E3_zero,-1.64,-1.5
+E3_zero,-0.5,-1.5
+E1_zero,-0.5,-1.5
+E1_zero,0.5,0.5
+E2_zero,0.5,0.5
+E2_zero,0.5,0.56
